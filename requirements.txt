@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+requests
+aiohttp
+httpx
+yfinance
+python-binance
+pydantic
+pydantic_settings 
+minio
+kafka-python

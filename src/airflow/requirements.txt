@@ -1,0 +1,14 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+apache-airflow-providers-apache-kafka
+apache-airflow-providers-postgres
+apache-airflow-providers-docker
+apache-airflow-providers-cncf-kubernetes
+apache-airflow-providers-amazon
+pyspark
+delta-spark
+kafka-python
+boto3
+minio
+psycopg2-binary
+pandas
+pyarrow
